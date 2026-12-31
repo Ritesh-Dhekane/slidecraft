@@ -1,0 +1,21 @@
+# slidecraft
+
+> AI presentation maker: describe a talk, edit the slides and export an editable PowerPoint file.
+
+slidecraft is an AI presentation maker. It is for students and anyone who has to make slides. Describe your presentation, then edit the slides in the browser. The app is free and needs no sign-in. Generating with AI needs a Gemini API key, which you can get from Google AI Studio. The key and your decks are stored in your browser.
+Built by Ritesh Dhekane, a full-stack developer in Pune (https://ritesh-dhekane.github.io/).
+
+## Features
+
+- Generate a deck with Google Gemini, using your own API key
+- Edit slides yourself or ask the chat for a change, with undo and redo
+- Present from the browser
+- Export a PowerPoint file in which text, shapes, tables and charts stay editable
+
+## Links
+
+- [Open the app](https://ritesh-dhekane.github.io/slidecraft/): create and edit decks
+
+## Author
+
+- [Ritesh Dhekane](https://ritesh-dhekane.github.io/): portfolio
